@@ -1,0 +1,16 @@
+把 Windows 完整包（CodexDragon-V34-Portable-Windows-x64-r5.zip）解壓後，
+將裡面的 output 資料夾整個複製到這裡，讓路徑變成：
+
+  mac/media/output/codex-startup-2k-144fps-crf16.mp4                         （單段，約 14 MB）
+  mac/media/output/versions/startup-living-v6/startup-intro.mp4              （三段式，約 10 MB）
+  mac/media/output/versions/startup-living-v6/startup-idle.mp4               （約 2.6 MB）
+  mac/media/output/versions/startup-living-v6/startup-finale.mp4             （約 3.4 MB）
+
+三段式三個檔案都在時用三段式；否則用單段那支。至少要有其中一組。
+放好後執行 ./build.sh，影片會被打包進 Codex Dragon.app。
+
+不想重新打包也可以：把同樣的 output 資料夾放到
+  ~/Library/Application Support/CodexDragonLauncher/media/
+App 會在執行時去那裡找。
+
+壁紙用的大影片（dragon-wallpaper-*.mp4、particle-v33）和 assets/ 圖片第一版用不到，不必複製。

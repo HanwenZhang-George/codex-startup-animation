@@ -1,0 +1,20 @@
+{
+  "codexAppPath": "",
+  "codexBundleIdentifier": "com.openai.codex",
+  "codexArguments": [],
+
+  "preferLivingFilm": true,
+  "videoFile": "output/codex-startup-2k-144fps-crf16.mp4",
+  "startupIntroFile": "output/versions/startup-living-v6/startup-intro.mp4",
+  "startupIdleFile": "output/versions/startup-living-v6/startup-idle.mp4",
+  "startupFinaleFile": "output/versions/startup-living-v6/startup-finale.mp4",
+
+  "handoffAtSeconds": 7.60,
+  "handoffFadeSeconds": 1.10,
+  "handoffWaitSeconds": 6.0,
+  "finaleImpactSeconds": 2.6527777777777777,
+  "minimumIdleSeconds": 8.0,
+  "readyStableSeconds": 1.0,
+  "startupReadyTimeoutSeconds": 90,
+  "respectReducedMotion": true
+}
